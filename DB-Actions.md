@@ -46,3 +46,18 @@ DB Actions to create elements in the FileSystem.
   ]
 }
 `
+
+## Query with inheritance relationships 
+`
+{
+  nodes(func: has(node_name))
+  {
+    node_name
+    type
+    content_location
+    inherits {
+      node_name
+    }
+  } 
+}
+`
