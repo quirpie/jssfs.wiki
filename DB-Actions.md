@@ -61,3 +61,8 @@ DB Actions to create elements in the FileSystem.
   } 
 }
 `
+
+## Add reference relationship
+`
+{ "set":[ { "uid": "0x2718", "references": { "uid": "0x2716" } } ] }
+`
