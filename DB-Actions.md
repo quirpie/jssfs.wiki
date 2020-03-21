@@ -13,13 +13,13 @@ DB Actions to create elements in the FileSystem.
 `
 ## Create file node
 `
-{
-  "set": [
-    {
-      "node_name": "jessy.md",
-      "type": 1
-    }
-  ]
+{ "set":
+ [
+   { "node_name": "jessy.md",
+    "type": 1,
+    "content_location": "content/jessy.md"
+   }
+ ]
 }
 `
 
