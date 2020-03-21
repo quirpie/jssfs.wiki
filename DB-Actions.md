@@ -33,3 +33,16 @@ DB Actions to create elements in the FileSystem.
   }
 }
 `
+## Create inheritance relationship
+`
+{
+  "set":[
+    {
+      "uid": "0x2715",
+      "inherits": {
+        "uid": "0x2716"
+      }
+    }
+  ]
+}
+`
