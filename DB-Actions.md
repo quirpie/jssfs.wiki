@@ -23,3 +23,13 @@ DB Actions to create elements in the FileSystem.
 }
 `
 
+## Query all nodes
+`
+{
+  nodes(func: has(node_name)) {
+    node_name
+    type
+    content_location
+  }
+}
+`
